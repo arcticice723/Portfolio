@@ -72,6 +72,13 @@ body{position:relative;isolation:isolate;overflow-x:hidden}
 
 .game-viewport{aspect-ratio:16/9;background:var(--bg)}
 .game-viewport iframe{display:block;width:100%;height:100%;border:0}
+.touch-game-note{display:none}
+@media (any-pointer:coarse){
+.game-viewport{position:relative;aspect-ratio:auto;padding-bottom:calc(56.25% + 72px)}
+.game-viewport iframe{position:absolute;inset:0}
+.keyboard-game-note{display:none}
+.touch-game-note{display:inline}
+}
 .run-art{isolation:isolate;background:#2b263b;color:#f5e900}
 .run-art::before{content:'';position:absolute;z-index:-1;inset:0;background:repeating-linear-gradient(155deg,transparent 0 36px,#655173 37px 40px,transparent 41px 56px)}
 .run-art small{color:var(--fg)}
@@ -91,7 +98,7 @@ body{position:relative;isolation:isolate;overflow-x:hidden}
       <iframe src="/game/index.html" title="The Forgotten Passage" allow="autoplay; fullscreen" loading="lazy"></iframe>
     </div>
   </div>
-  <p class="note">Click or tab into the game. Use A/D or the arrow keys to move and Space to jump.</p>
+  <p class="note"><span class="keyboard-game-note">Click or tab into the game. Use A/D or the arrow keys to move and Space to jump.</span><span class="touch-game-note">Hold an arrow to move. Tap Jump to hop, or hold it to jump higher.</span></p>
 </section>
 <section class="section wrap" id="projects"><div class="heading"><div><p class="eyebrow">SELECTED WORK / 2026</p><h2>Projects<span>.</span></h2></div><p class="note">A growing collection of games, environments, and 3D work. Select a project to view its current details.</p></div><div class="grid">
 <article class="card feature"><div class="art nexus"><small>01 / WEB GAMES</small>NEXUS_</div><div class="body"><div class="meta"><span>GAME HUB</span><b>IN DEVELOPMENT</b></div><h3>Nexus</h3><p>A multi-game website bringing browser games together, starting with Pokémon Move Battle and leaving room for future games.</p><button class="detail" data-id="nexus">View project details ↗</button></div></article>
