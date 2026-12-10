@@ -113,6 +113,14 @@ h1,h2,h3,.nexus,.war-saga strong,.velocity-art strong {
 }
 .hero h1 {font-weight:700;letter-spacing:-.05em}
 .heading h2,.closing h2 {letter-spacing:-.04em}
+.closing-kicker {
+  margin:0 0 22px;
+  padding-left:14px;
+  border-left:4px solid currentColor;
+  font:700 clamp(21px,3vw,34px)/1.05 "Barlow Semi Condensed", Geist, system-ui, sans-serif;
+  letter-spacing:.035em;
+  text-transform:uppercase;
+}
 .nexus,.war-saga strong {letter-spacing:-.035em;font-weight:700}
 .velocity-art strong {font-weight:700}
 .card-link {display:block;height:100%}
