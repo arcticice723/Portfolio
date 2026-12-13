@@ -145,3 +145,9 @@ body{position:relative;isolation:isolate;overflow-x:hidden}
 }
 
 .footer-donate{flex-basis:100%;width:100%;margin:16px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.5;text-align:center}
+
+/* Support CTA in homepage closing section */
+.closing-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.closing-actions .btn:last-child{background:transparent;color:#171717;border:2px solid #171717;padding:10px 16px}
+.closing-actions .btn:last-child:hover{background:#171717;color:var(--y)}
+.closing-support-note{max-width:58ch;margin:14px 0 0;font-size:14px;line-height:1.5}
